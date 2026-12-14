@@ -130,7 +130,7 @@ export const getTeamDescription = (member: TeamMember): string => {
 
   else if(member.name === 'Jayati Babla') {
 
-    return `Joined Mar 13, 2025 • 11th grade • Francis Parker School • San Diego, CA\n\nJayati leads Natural Sciences curricula and programs at Project NexTech. She also teaches programs in San Diego and helps with social media advertising and outreach. She volunteers with Project NexTech because she wants to aid the education of students who might otherwise receive little exposure to science and technology.\n\nOutside of Project NexTech, Jayati is an involved member of her school's Model United Nations team, researching for and attending conferences. She also volunteers with Girl Scouts and Key Club, and makes ceramic art.\n\nOther extracurriculars: Model United Nations, Key Club, Ceramics\n\nInterests: Politics, History, Art, Biology, Basketball`;
+    return `Joined Mar 13, 2025 • 11th grade • San Diego, CA\n\nJayati leads Natural Sciences curricula and programs at Project NexTech. She also teaches programs in San Diego and helps with social media advertising and outreach. She volunteers with Project NexTech because she wants to aid the education of students who might otherwise receive little exposure to science and technology.\n\nOutside of Project NexTech, Jayati is an involved member of her school's Model United Nations team, researching for and attending conferences. She also volunteers with Girl Scouts and Key Club, and makes ceramic art.\n\nOther extracurriculars: Model United Nations, Key Club, Ceramics\n\nInterests: Politics, History, Art, Biology, Basketball`;
 
   }
 
@@ -182,6 +182,18 @@ export const getTeamDescription = (member: TeamMember): string => {
 
   }
 
+  else if(member.name === 'Yusha Khan') {
+    return `Joined [Date TBD] • 10th grade • Francis Parker School • San Diego, CA\n\nOutside PNT, Yusha is a member of FRC Team 2485's design department and plays tennis. He also volunteers with Team Ripple and creates passion projects on his own.`;
+  }
+  else if(member.name === 'Maanya Tiwari') {
+    return `Joined [Date TBD] • 10th grade • Canyon Crest Academy • San Diego, CA\n\nMaanya volunteers with Project NexTech to inspire young students to pursue STEM careers and give back to the community that made her passionate about STEM when she was younger. Outside of Project NexTech, Maanya swims competitively and is a member of FRC Team 3647's electrical department. She is currently working on her Girl Scouts Gold Award.`;
+  }
+  else if(member.name === 'Mehwish Anam') {
+    return `Joined [Date TBD] • 11th grade • Scripps Ranch High School • San Diego, CA\n\nMore information will be added soon.`;
+  }
+  else if(member.name === 'Ryden Bercovitch') {
+    return `Joined [Date TBD] • 10th grade • Del Norte High School • San Diego, CA\nMore information will be added soon.`;
+  }
   else if(member.name === 'TBD') {
 
     return 'Position to be filled. More information will be added soon.';

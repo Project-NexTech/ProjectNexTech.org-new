@@ -16,6 +16,10 @@ const departmentManagers = [
  { name: 'Jayati Babla', role: 'Curriculum Manager'},
  { name: 'Aanya Babla', role: 'Social Media Manager'},
  { name: 'Raikishori De', role: 'Communications Manager'},
+ { name: 'Yusha Khan', role: 'Communications Manager'},
+ { name: 'Maanya Tiwari', role: 'Communications Manager'},
+ { name: 'Mehwish Anam', role: 'Curriculum Manager'},
+ { name: 'Ryden Bercovitch', role: 'Software Manager'},
 ];
 const boardOfDirectors = [
   { name: 'Shounak Ray Chaudhuri', role: 'Chair'},
