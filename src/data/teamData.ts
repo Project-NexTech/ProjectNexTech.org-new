@@ -84,6 +84,8 @@ export const getTeamImages = (name: string): string[] => {
 
     'Raikishori De': ['/img/team/raikishori_de.png', '/img/team/rd_1.png', '/img/team/rd_2.png', '/img/team/rd_3.png', '/img/team/rd_4.png', '/img/team/rd_5.png'],
 
+    'Maanya Tiwari': ['/img/team/maanya_tiwari.png', '/img/team/mt_1.png', '/img/team/mt_2.png', '/img/team/mt_3.png', '/img/team/mt_4.png', '/img/team/mt_5.png'],
+
     'Paul Hsu': ['/img/team/nt_leader.png'],
 
     'Jocelyn Slape': ['/img/team/nt_leader.png'],
